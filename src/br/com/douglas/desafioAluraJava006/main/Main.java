@@ -6,10 +6,8 @@ import java.util.Scanner;
 public class Main {
 
 	public static void main(String[] args) {
-
 		
-		
-		MensagemBoasVindas("Praticando Java: variáveis e tipos");
+		MensagemBoasVindas("Praticando Java: condicionais if e else");
 		MenuDeOpcoes();
 		
 	}
